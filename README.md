@@ -1,5 +1,7 @@
 # pack-layout
 
+[Source](https://github.com/SuperInstance/pack-layout) · [API docs](https://docs.rs/pack-layout) · [crates.io](https://crates.io/crates/pack-layout)
+
 `pack-layout` names the NVFP4 field and record layout of an f32 stream, pads that stream, and refuses a silent mixed pack.
 
 This crate does not quantize. It does not call `nvfp4-codec`. It does not recover dyadic bits. A layout name is not a drift figure.
@@ -9,8 +11,13 @@ Library name: `pack_layout`. This is an independent crate. There is no workspace
 ## Install
 
 ```sh
-unset CARGO_TARGET_DIR
-cargo test --offline --target-dir ./target
+cargo add pack-layout
+```
+
+To run the tests from a clone:
+
+```sh
+cargo test
 ```
 
 ## Level 1 — arrange a named pair
@@ -50,6 +57,11 @@ Unknown layout, empty records, or a non-finite field is an error and no streams.
 A successful arrange does not prove that any layout recovered dyadic bits. It does not prove that a layout change is a better reconstruction. A layout name is not a drift figure. This crate does not quantize.
 
 Read [docs/guide.md](docs/guide.md) for the pack rules and [docs/agents.md](docs/agents.md) for the call contract.
+
+## Related crates
+
+- [`nvfp4-codec`](https://crates.io/crates/nvfp4-codec): does the NVFP4 quantizing this crate does not
+- [`tile-splat`](https://crates.io/crates/tile-splat): builds tiles in the matching GPU shape
 
 ## License
 

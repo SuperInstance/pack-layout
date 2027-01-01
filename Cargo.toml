@@ -1,6 +1,6 @@
 [package]
 name = "pack-layout"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.77"
 license = "MIT OR Apache-2.0"
@@ -8,6 +8,7 @@ description = "Name the NVFP4 field and record layout of an f32 stream, pad it, 
 readme = "README.md"
 repository = "https://github.com/SuperInstance/pack-layout"
 homepage = "https://github.com/SuperInstance/pack-layout"
+documentation = "https://docs.rs/pack-layout"
 keywords = ["nvfp4", "layout", "pad", "record"]
 categories = ["encoding", "science"]
 
