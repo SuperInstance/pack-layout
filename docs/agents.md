@@ -64,7 +64,7 @@ A refused call returns one `LayoutError` and no streams. Do not fall through to 
 
 ## Out of scope
 
-NVFP4 quantize (`nvfp4-codec`), origin subtract (`origin-tile`), occupancy codes (`tile-splat`), residual recovery, dyadic bit recovery, GPU launch, rate claims, and treating a layout name as a drift figure.
+NVFP4 quantize (`nvfp4-codec`), origin subtract, occupancy codes (`tile-splat`), residual recovery, dyadic bit recovery, GPU launch, rate claims, and treating a layout name as a drift figure.
 
 ## Does not prove
 
